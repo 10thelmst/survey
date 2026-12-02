@@ -38,6 +38,8 @@ export default function FormGenerator() {
     { value: 'Cash Releasing/Check Releasing', label: 'Cash Releasing / Check Releasing', shortcut: 'C' },
     { value: 'Freedom of Information (FOI) Inquiries', label: 'Freedom of Information (FOI) Inquiries', shortcut: 'I' },
     { value: "Supplemental Medical Assistance for OFW's (MedPlus)", label: "Supplemental Medical Assistance for OFW's (MedPlus)", shortcut: 'D' },
+    { value: 'Social Benefits- Disability and Dismemberment', label: 'Social Benefits- Disability and Dismemberment', shortcut: 'B' },
+    { value: 'Social Benefits- Death Benefits/Human Remains', label: 'Social Benefits- Death Benefits/Human Remains', shortcut: 'H' },
     { value: 'Others', label: 'Others', shortcut: '0' },
   ];
 
@@ -131,7 +133,9 @@ export default function FormGenerator() {
         c: serviceOptions[12].value,
         i: serviceOptions[13].value,
         d: serviceOptions[14].value,
-        0: serviceOptions[15].value,
+        b: serviceOptions[15].value,
+        h: serviceOptions[16].value,
+        0: serviceOptions[17].value,
       };
 
       if (key in serviceShortcutMap) {
@@ -612,7 +616,7 @@ export default function FormGenerator() {
 
           <div className="col-md-6">
             <label className="form-label fw-bold">
-              Service Availed <span className="fst-italic text-muted fw-normal fs-6">(Press 1-0 or S, E, P, L, R, U, C, I, D)</span>
+              Service Availed <span className="fst-italic text-muted fw-normal fs-6">(Press 1-0 or S, E, P, L, R, U, C, I, D, B, H)</span>
             </label>
             {serviceOptions.map((option) => (
               <div className="form-check" key={option.value}>
